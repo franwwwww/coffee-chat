@@ -1,0 +1,14 @@
+{
+  "name": "coffee-chat",
+  "description": "Claude skill for networking chats: the request message, a one-screen card with four questions, the debrief, the thank-you note and a local log of who led to whom. English, Italian, Spanish.",
+  "owner": {
+    "name": "franwwwww"
+  },
+  "plugins": [
+    {
+      "name": "coffee-chat",
+      "source": "./",
+      "description": "Claude skill for networking chats: the request message, a one-screen card with four questions, the debrief, the thank-you note and a local log of who led to whom. English, Italian, Spanish."
+    }
+  ]
+}
